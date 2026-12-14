@@ -8,6 +8,8 @@ You can email me at raog@utexas.edu to connect.
 
 ## How I work
 
+I am happiest working collaboratively within technical teams. My goal is to build respect and trust within the team with the deeply held belief that subject matter experts contribute the 'art' to any science. 
+
 I work with prototypes and wireframes, because a visual example demonstrates a thought process faster than a written spec does. I ground design decisions in real data, so I query the schema while I wireframe instead of designing against a guess. When live testing shows a decision is wrong, I change the solution.
 
 I use Claude Code to draft PRDs and build wireframes, but I check it's output as any subject matter expert must (I do not share AI Slop). I verify its claims against the actual code and data, serving as a prototypes first user/tester. I run structured interviews with users, so that I build what customers need and what the business can sell.
